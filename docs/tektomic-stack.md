@@ -21,7 +21,8 @@ Last verified: 2026-12-15
 
 ## 2. Installed Runtimes & Tools (ThinkCentre)
 - **Windows:** `Python 3.14.6`, `Node.js v26.13.0`, `cloudflared 2026.10.1`, `git 2.55.0`, `gh 2.106.1`
-- **WSL2 (Debian, systemd enabled):** `/usr/bin/docker` installed (`AdamDebian` in `docker` group)
+- **WSL2 (Debian, `systemd=true`):** `Docker 29.6.2` + `Docker Compose v5.3.1` installed and running (`AdamDebian` in `docker` group); `ai-receptionist/docker-compose.yml` validated cleanly.
+- **`ai-receptionist/.venv`:** Present and working; `pytest --basetemp=.pytest_tmp -q` passes **121/122** tests (`test_demo_is_off_by_default` failed due to local `.env` setting).
 
 ## 3. Tektomic Inc. Diaguide Audit Summary
 Master Diaguide built at `C:\Users\atomi\AntiGrav\Projects\Tektomic.Inc\diaguide\index.html` (7 stages + 2 foundations, 23 nodes):
